@@ -1,5 +1,5 @@
 按需加载bootstrap特定模块,就需要单独编译bootstrap特定模块。
-比如你只对bootstrap的按钮感兴趣，只想引用按钮对应的样式，则可以新建一个less文件（**custom_button.less**）：
+比如你只对bootstrap的按钮感兴趣，只想引用按钮对应的样式，则可以新建一个less文件（ **custom_button.less** ）：
 ```
 /*先引入variables.less和mixins.less，再引入buttons.less*/
 @import "variables.less"; 
@@ -36,7 +36,7 @@
 @btnInverseBackground:              #444;
 @btnInverseBackgroundHighlight:     @grayDarker;
 ```
-推荐把上面的代码放在在 **custom_button.less** 中修改，而不要直接修改 **variables.less** 文件。比如以**custom_button.less**下面的形式：
+推荐把上面的代码放在在 **custom_button.less** 中修改，而不要直接修改 **variables.less** 文件。比如以  **custom_button.less** 下面的形式：
 ```
 @import "variables.less"; 
 @import "mixins.less";
