@@ -10,6 +10,8 @@
 编译`lessc custom_button.less > custom_button.css `
  **custom_button.css** 就是你想要的样式了。
 
+重载（自定义）bootstrap模块样式
+===========================
 如果想自定义button样式，可以修改下面的变量（button对应变量都包含在 **variables.less** 文件中）,然后重新使用lessc编译：
 ```less
 // Buttons
@@ -36,7 +38,7 @@
 @btnInverseBackground:              #444;
 @btnInverseBackgroundHighlight:     @grayDarker;
 ```
-推荐把上面的代码放在在 **custom_button.less** 中修改，而不要直接修改 **variables.less** 文件。比如以  **custom_button.less** 下面的形式：
+推荐把上面的代码放在在 **custom_button.less** 中修改，而不要直接修改 **variables.less** 文件。比如  **custom_button.less** 以下面的形式：
 ```
 @import "variables.less"; 
 @import "mixins.less";
