@@ -1,4 +1,4 @@
-Bootstrap 使用:empty这个伪类来解决badge内容为空时不收缩bug：[Collapse labels/badges](https://github.com/twitter/bootstrap/issues/5775)
+Bootstrap 使用:empty这个伪类来实现label和badge内容为空时自动隐藏功能：[Collapse labels/badges](https://github.com/twitter/bootstrap/issues/5775)
 ```
 .label:empty,
 .badge:empty {
