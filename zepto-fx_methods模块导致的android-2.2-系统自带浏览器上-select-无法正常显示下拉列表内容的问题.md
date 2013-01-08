@@ -1,7 +1,7 @@
 android 2.2 系统自带浏览器上`<select> `标签 ，手指触摸无法触发下拉列表内容的正常显示。
 
 仔细排查，发现是Zepto.js（Zepto v1.0rc1-120-gbe161c9）导致的bug：
-只要使用Zepto.fn.show函数来显示隐藏的select元素（或者select的父容器），就无法触摸出发下来列表的显示。
+只要使用Zepto.fn.show函数来显示隐藏的select元素（或者select的父容器），就无法触摸触发下拉列表的显示。
 
 解决办法很简单：
 ```
