@@ -22,3 +22,5 @@ $('#anySelect')[0].style.display = 'inline-block';//使用原生方法，直接�
     return anim(this, speed, 1, '1,1', callback) //定位是该处动画导致的问题，如果origShow之后立即return,就不会有问题。
   }
 ```
+
+http://blog.cdeutsch.com/2011/01/android-browser-issues.html 这个blog说的 -webkit-backface-visibility 也可能导致android系统浏览器bug，但我在2.2系统上没有重现。
