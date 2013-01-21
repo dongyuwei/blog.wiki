@@ -1,6 +1,6 @@
-see http://www.lightinthebox.com/Sheath--Column-Bateau-Short--Mini-Chiffon-Wedding-Dress--WSH1102543-_p172450.html
-1. 下拉列表(有无过滤功能,键盘导航，是否一体化显示，触发事件)
+[婚纱单品页](http://www.lightinthebox.com/Sheath--Column-Bateau-Short--Mini-Chiffon-Wedding-Dress--WSH1102543-_p172450.html)
 
+1. 下拉列表(有无过滤功能,键盘导航，是否一体化显示，触发事件)
  1. 国家下拉列表（可搜索过滤）
  2. 货币下拉列表
  3. 更多语言下拉列表
@@ -22,4 +22,3 @@ see http://www.lightinthebox.com/Sheath--Column-Bateau-Short--Mini-Chiffon-Weddi
 14. media组件（图文混排）
 15. 页脚footer大模块
 16. 广告，统计模块
-
