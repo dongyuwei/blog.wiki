@@ -4,12 +4,8 @@
 `vim ~/.ssh/config`
 ```
 ## Outside of the firewall, use connect command with SOCKS conenction.
-Host *
+Host *.github.com
    ProxyCommand connect -S 127.0.0.1:9999 %h %p
-
-## Inside of the firewall, use connect command with direct connection.
-Host *.tbox.me
-   ProxyCommand connect %h %p
 ```
-3. 现在就可以正常使用git命令了，如git clone。
+3. 注意1和2的顺序。现在就可以正常使用git命令了，如git clone。
 4. [connect-proxy参考文档](https://bitbucket.org/gotoh/connect/wiki/Home)
