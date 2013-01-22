@@ -3,7 +3,7 @@
 2. config ssh client using ProxyCommand
 `vim ~/.ssh/config`
 ```
-## Outside of the firewall, use connect command with SOCKS conenction.
+## 目前只配置github.com域名下ssh通信通过socks代理
 Host *.github.com
    ProxyCommand connect -S 127.0.0.1:9999 %h %p
 ```
