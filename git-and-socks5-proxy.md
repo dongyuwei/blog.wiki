@@ -12,4 +12,4 @@ Host *.tbox.me
    ProxyCommand connect %h %p
 ```
 3. 现在就可以正常使用git命令了，如git clone。
-4. [connect-proxy参考文档]https://bitbucket.org/gotoh/connect/wiki/Home
+4. [connect-proxy参考文档](https://bitbucket.org/gotoh/connect/wiki/Home)
