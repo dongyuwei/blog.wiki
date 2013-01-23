@@ -8,4 +8,7 @@ Host *.github.com
    ProxyCommand connect -S 127.0.0.1:9999 %h %p
 ```
 3. 注意1和2的顺序。现在就可以正常使用git命令了，如git clone。
-4. [connect-proxy参考文档](https://bitbucket.org/gotoh/connect/wiki/Home)
+4. 浏览器配置使用这个socks5代理 127.0.0.1:9999。
+  1. firefox注意配置network.proxy.socks_remote_dns为true，让dns查询也通过socks proxy。
+  2. chrom使用SwitchySharp插件来指定socks代理，它也能解决dns proxy的问题。
+5. [connect-proxy参考文档](https://bitbucket.org/gotoh/connect/wiki/Home)
