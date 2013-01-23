@@ -8,7 +8,6 @@ less是对现有css的扩展语言，它支持variables（注意less中变量也
 3. 注意，less不会自动排除重复的`@import` 引用（less or css）。`@import-once` 可用于只加载一次。
 4. less的`@import`可以出现在less源码的任意位置，而css的`@import`只能出现在css文件开头部分。参见一个issues提案讨论https://github.com/cloudhead/less.js/issues/484 所以使用@import混合引用less和css，编译出来的结果很可能是不合预期的。需要预处理步骤。最好的方法是避免混合引用，统一使用less来引入，这样解析出来的顺序就不会乱。
 5. lessc编译less或者css文件时，使用@import 引入的.css后缀文件会被保留，需要额外处理才能把该css文件内容合并进来。see https://github.com/cloudhead/less.js/issues/303  我这个脚本（https://github.com/dongyuwei/ria-packager/blob/master/lib/css/combineOne.js#L138）可以自动合并@import的css。
-
 6. 安装less编译器（需要先安装nodejs）：`npm install -g less`
 7. 使用`lessc source destination --compress` (`--compress 选项` 会生成压缩版css，可用于线上发布环境。)
 8. less中也可以直接写js。 以` 和 ` 包含的就会被当成js代码来解析。lessc是nodejs写的，实现这个功能很easy：
@@ -30,5 +29,17 @@ less是对现有css的扩展语言，它支持variables（注意less中变量也
   -webkit-mask: -webkit-20;
   -moz-mask: -moz-20;
   mask: 20;
+}
+```
+9. less不能识别的css规则可以转义： https://github.com/cloudhead/less.js/issues/1116 ，如：
+```
+div {
+    background: url('/path/to/image.png') left center / contain no-repeat;
+}
+```
+lessc 解析时会报错，可以使用~" "转义:
+```
+div {
+    background: ~"url('/path/to/image.png') left center / contain no-repeat";
 }
 ```
