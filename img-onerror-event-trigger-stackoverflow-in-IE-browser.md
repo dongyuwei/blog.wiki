@@ -30,8 +30,7 @@ IE浏览器下可以这样解决：
 var oImg = document.getElementById('test');
 oImg.onerror = function(){
     oImg.onerror = null;
-    alert('img load error')
-    oImg.src = 'http://local123xyz.com/test.png';// 再请求一次。这在ie浏览器（测试了IE8）下会触发死循环
+    oImg.src = 'http://local123xyz.com/test.png';
     
 };
 oImg.src = 'http://local123xyz.com/test.png'
