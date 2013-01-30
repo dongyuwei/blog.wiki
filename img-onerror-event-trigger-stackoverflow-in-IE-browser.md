@@ -1,3 +1,4 @@
+##img onerror event trigger stackoverflow in IE browser，test code：
 ```
 <!DOCTYPE html>
 <html>
