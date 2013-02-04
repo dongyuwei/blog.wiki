@@ -3,6 +3,12 @@
 * yum install ImageMagick-devel ImageMagick-c++-devel
 * gem install rmagick
 ```
+test:
+```
+require 'rubygems'
+require 'RMagick'
+```
+
 系统环境：
 ```
 ruby -v
