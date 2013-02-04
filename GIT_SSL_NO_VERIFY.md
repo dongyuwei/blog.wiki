@@ -10,3 +10,4 @@ fatal: HTTP request failed
 ```
 env GIT_SSL_NO_VERIFY=true git clone https://github.com/dongyuwei/sprite-factory.git
 ```
+或者设置`git config --global http.sslVerify false`
