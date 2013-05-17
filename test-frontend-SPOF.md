@@ -29,7 +29,7 @@ firefox浏览器下禁止dns缓存方法:
 3. 运维监控
 
 ### 参考链接:
-[frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
-[testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
-[spofcheck-fighting-frontend-spof-at-its-root](http://calendar.perfplanet.com/2012/spofcheck-fighting-frontend-spof-at-its-root/)
-https://gist.github.com/dongyuwei/5506992
+1. [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
+2. [testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
+3. [spofcheck-fighting-frontend-spof-at-its-root](http://calendar.perfplanet.com/2012/spofcheck-fighting-frontend-spof-at-its-root/)
+4. https://gist.github.com/dongyuwei/5506992
