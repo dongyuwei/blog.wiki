@@ -23,7 +23,12 @@ firefox浏览器下禁止dns缓存方法:
 
 另外,在fiddle QuickExec输入框中输入 `bp`,回车,可以列出所有可用的breakpoint命令.
 
-参考链接:
+### 如何避免前端单点故障?
+1. 尽量在页脚异步加载js(包括第三方脚本)
+2. 加强测试
+3. 运维监控
+
+### 参考链接:
 [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
 [testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
 [spofcheck-fighting-frontend-spof-at-its-root](http://calendar.perfplanet.com/2012/spofcheck-fighting-frontend-spof-at-its-root/)
