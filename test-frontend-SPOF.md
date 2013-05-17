@@ -24,7 +24,7 @@ firefox浏览器下禁止dns缓存方法:
 另外,在fiddle QuickExec输入框中输入 `bp`,回车,可以列出所有可用的breakpoint命令.
 
 ### 如何避免前端单点故障?
-1. 尽量在页脚异步加载js(包括第三方脚本) 如```<script async defer src="http://blackhole.webpagetest.org/test.js" type="text/javascript"></script>```
+1. 尽量在页脚 **异步加载** (增加async或defer属性,或者其他异步加载方式)js(包括第三方脚本) 如```<script async defer src="http://blackhole.webpagetest.org/test.js" type="text/javascript"></script>```
 2. 加强测试
 3. 运维监控
 
