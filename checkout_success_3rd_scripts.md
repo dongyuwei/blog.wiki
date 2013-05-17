@@ -19,9 +19,9 @@ var ef_pixel_host="pixel2539.everesttech.net";
 effp();
 </script>
 ```
-**优化方案** : 异步加载,回调中执行请求.
-
+**优化方案** : 异步加载,回调中执行请求.让合作方修改js脚本,避免使用全局变量.
 <hr>
+
 ```html
 <script type="text/javascript">
     /* NexTag ROI Optimizer Data */
