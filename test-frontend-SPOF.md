@@ -18,13 +18,13 @@ firefox浏览器下禁止dns缓存方法:
 浏览器地址栏中输入about:config,回车.---> 在列表任意一项上,右键->新建->Integer类型key --->设置key为network.dnsCacheExpiration ----> 设置value为0(即强制不缓存dns解析结果)
 
 ### 使用fiddle代理,对特定http(s)链接加断点:
-例如设置只拦截http://partner.googleadservices.com/gampad/google_service.js这个脚本,如下:
+例如设置只拦截 http://partner.googleadservices.com/gampad/google_service.js 这个脚本,如下:
 在fiddle QuickExec输入框中输入 `bpafter http://partner.googleadservices.com/gampad/google_service.js`. 
 
 另外,在fiddle QuickExec输入框中输入 `bp`,回车,可以列出所有可用的breakpoint命令.
 
 ### 如何避免前端单点故障?
-1. 尽量在页脚异步加载js(包括第三方脚本) 如`<script async defer src="http://blackhole.webpagetest.org/test.js" type="text/javascript"></script>`
+1. 尽量在页脚异步加载js(包括第三方脚本) 如```<script async defer src="http://blackhole.webpagetest.org/test.js" type="text/javascript"></script>```
 2. 加强测试
 3. 运维监控
 
@@ -32,3 +32,4 @@ firefox浏览器下禁止dns缓存方法:
 [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
 [testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
 [spofcheck-fighting-frontend-spof-at-its-root](http://calendar.perfplanet.com/2012/spofcheck-fighting-frontend-spof-at-its-root/)
+https://gist.github.com/dongyuwei/5506992
