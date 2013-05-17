@@ -1,5 +1,4 @@
 checkout_success支付成功页面第三方脚本(因为img请求不阻塞页面显示,故此次分析不包括img请求)
-==================================
 
 ```html
 <script type="text/javascript" src="https://www.googleadservices.com/pagead/conversion.js"></script>
