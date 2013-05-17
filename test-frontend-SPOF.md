@@ -26,3 +26,4 @@ firefox浏览器下禁止dns缓存方法:
 参考链接:
 [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
 [testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
+[spofcheck-fighting-frontend-spof-at-its-root](http://calendar.perfplanet.com/2012/spofcheck-fighting-frontend-spof-at-its-root/)
