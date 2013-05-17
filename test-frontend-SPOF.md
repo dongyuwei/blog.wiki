@@ -1,6 +1,11 @@
 # 什么是前端单点故障?
 简单理解,即因为某个静态资源(js,css,@font-face自定义字体)加载失败或者阻塞请求,导致页面主体非正常渲染.
 
+# 什么情况下可能会造成前端单点故障?
+1. 特定的资源(如(js,css,@font-face)
+2. 资源加载位置,加载方式(同步阻塞方式时)
+3. dns解析,服务器应答,网络超时等都可能造成资源加载失败,或者长时间阻塞请求.
+
 如何测试前端单点故障?
 ### 使用blackhole.webpagetest.org (IP: 72.66.115.13)提供的服务,即配置要测试的资源ip为72.66.115.13.
 例如测试`<script type="text/javascript" src="http://partner.googleadservices.com/gampad/google_service.js"></script>`的阻塞效果,可以如下配置:
@@ -20,3 +25,4 @@ firefox浏览器下禁止dns缓存方法:
 
 参考链接:
 [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
+[testing-for-frontend-spof](http://blog.patrickmeenan.com/2011/10/testing-for-frontend-spof.html)
