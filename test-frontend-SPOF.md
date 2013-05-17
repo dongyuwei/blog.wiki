@@ -25,8 +25,8 @@ firefox浏览器下禁止dns缓存方法:
 
 ### 如何避免前端单点故障?
 1. 尽量在页脚 **异步加载** (增加async或defer属性,或者其他异步加载方式)js(包括第三方脚本) 如```<script async defer src="http://blackhole.webpagetest.org/test.js" type="text/javascript"></script>```
-2. 加强测试
-3. 运维监控
+2. 加强测试.测试所有可能造成前端单点故障的静态资源.
+3. 运维监控:对关键资源加监控,有异常立即报警.
 
 ### 参考链接:
 1. [frontend SPOF](http://www.stevesouders.com/blog/2010/06/01/frontend-spof/)
