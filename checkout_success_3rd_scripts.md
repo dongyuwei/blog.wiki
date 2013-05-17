@@ -1,0 +1,142 @@
+checkout_success支付成功页面第三方脚本(因为img请求不阻塞页面显示,故此次分析不包括img请求)
+==================================
+
+```html
+<script type="text/javascript" src="https://www.googleadservices.com/pagead/conversion.js"></script>
+```
+这个总共有 **46个js** , 并且里面使用了document.write. **优化方案** : 合并请求,置于页面最底部.
+<hr>
+```html
+<script language="javascript" src="https://www.everestjs.net/static/st.js"></script>
+<script language="javascript">
+var ef_event_type="transaction";
+var ef_transaction_properties = "ev_orders=1&ev_order_amount=1&ev_order_revenue=292&ev_transid=1305162104663389";
+
+var ef_segment = "637";
+var ef_search_segment = "";
+var ef_userid="2539";
+var ef_pixel_host="pixel2539.everesttech.net";
+effp();
+</script>
+```
+**优化方案** : 异步加载,回调中执行请求.
+
+<hr>
+```html
+<script type="text/javascript">
+    /* NexTag ROI Optimizer Data */
+    var id = '3635451';
+    var rev = '151.98';
+    var order = '1305162104663389';
+    var cats = 'Weddings & Events';
+    var prods = 'Audrey Hepburn Funny Face Ball Gown Bateau Knee-length Satin Tulle Wedding Dress';
+    var units = '1';
+</script>
+<script type="text/javascript" src="https://imgsrv.nextag.com/imagefiles/includes/roitrack.js"></script>
+```
+**优化方案** : 异步加载,合并2个请求. 必须强烈要求合作方修改js脚本,不能使用这些容易冲突的全局变量!
+<hr>
+
+
+```html
+<script language="javascript">
+        /* Performance Tracking Data */
+        var mid            = '181636';
+        var cust_type      = '1';
+        var order_value    = '107.8906050396';
+        var order_id       = '1305162104663389';
+        var units_ordered  = '1';
+</script>
+<script language="javascript" src="https://www.shopzilla.com/css/roi_tracker.js"></script>
+```
+**优化方案** : 异步加载, 合并2个js请求. 必须强烈要求合作方修改js脚本,不能使用这些容易冲突的全局变量!
+<hr>
+
+```html
+<script language="JavaScript">
+var merchant_id = '444995';
+var order_amt = '151.98';
+var category_name = 'Weddings & Events';
+var category_id = '1180';
+var product_name = 'Audrey Hepburn Funny Face Ball Gown Bateau Knee-length Satin Tulle Wedding Dress';
+var product_id = '61496';
+var order_id = '1305162104663389';
+</script>
+<script language="JavaScript" src="https://stat.DealTime.com/ROI/ROI.js?mid=444995">
+</script>
+```
+**优化方案** : 异步加载. 要求合作方修改js脚本,不能使用这些容易冲突的全局变量.
+<hr>
+
+```html
+
+<script language="JavaScript" src="https://roi.business.com/crm/js/conversion.js"></script>
+<script language="JavaScript" type="text/javascript">
+var bdc_conversion_value = 0.00;
+var bdc_conversion_id = "12343";  // Important - don't change
+BDC_RecordConversion(bdc_conversion_value, bdc_conversion_id);
+</script>
+```
+**优化方案** : 异步加载. 回调中发请求. 要求合作方修改js脚本,避免使用全局变量.
+<hr>
+
+```html
+<script language="JavaScript">
+var merchant_id = '504143';
+var order_amt = '107.8906050396';
+var category_name = 'Weddings & Events';
+var category_id = '1180';
+var product_name = 'Audrey Hepburn Funny Face Ball Gown Bateau Knee-length Satin Tulle Wedding Dress';
+var product_id = '61496';
+var order_id = '1305162104663389';
+</script>
+<script language="JavaScript" src="https://stat.DealTime.com/ROI/ROI.js?mid=504143">
+</script>
+```
+**优化方案** : 异步加载.  要求合作方修改js脚本,避免使用容易冲突的全局变量.
+<hr>
+
+```html
+<script language="Javascript">
+    var merchant_account_id='58058';
+    var m_order_id='1305162104663389';
+    var m_order_value='151.98';
+    var m_category_name='Weddings & Events';
+    var m_product_id='61496';
+    var m_product_name='Audrey Hepburn Funny Face Ball Gown Bateau Knee-length Satin Tulle Wedding Dress';
+    var m_price='146.9900';
+    var m_quantity='1';
+</script>
+<script language="Javascript" src="https://merchant.pronto.com/js/roi.js"></script>
+```
+**优化方案** : 异步加载.  要求合作方修改js脚本,避免使用全局变量.
+<hr>
+
+```html
+<script id="mstag_tops" type="text/javascript" src="//flex.atdmt.com/mstag/site/05ebbec8-5644-4a8a-ae29-94ef9bb6bfcf/mstag.js"></script>
+<script type="text/javascript"> 
+mstag.loadTag("analytics", {dedup:"1",domainId:"1269917",type:"1",revenue:"292",actionid:"30500"})
+</script>
+```
+**优化方案** : 异步加载,合并3个请求.  要求合作方修改js脚本,避免使用全局变量.
+<hr>
+
+```html
+<script language="JavaScript" src="https://stat.DealTime.com/ROI/ROI.js?mid=507508"></script>
+```
+**优化方案** : 异步加载,合并3个请求.
+<hr>
+
+```html
+<script src="https://seal.verisign.com/getseal?host_name=www.lightinthebox.com&size=S&use_flash=YES&use_transparent=YES&lang=en" type="text/javascript"></script>
+```
+**优化方案** : 异步加载(没有用了就下线!).
+<hr>
+
+```html
+<script type="text/javascript" src="//d3cxv97fi8q177.cloudfront.net/foundation-A43733-743c-42c3-8c1f-0a9c595cd3371.js"></script>
+```
+**优化方案** : 异步加载.
+
+
+
