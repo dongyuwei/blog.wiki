@@ -1,7 +1,8 @@
 edit 
 https://github.com/senchalabs/jQTouch/blob/master/.gitmodules
 
-rewrite 
+rewrite :
+
 1. git://github.com/madrobby/zepto.git to https://github.com/madrobby/zepto.git
 2. git://github.com/senchalabs/compass-recipes.git to https://github.com/senchalabs/compass-recipes.git
 ```
