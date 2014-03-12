@@ -24,7 +24,7 @@ app.use(function *(next){
 });
 
 app.use(function *(){
-    this.body = yield getCallStacktackThunk();
+    this.body = yield getCallStacktackThunk();//[1,2,3,4,5,6]
 });
 
 function getCallStacktack(callback) {
