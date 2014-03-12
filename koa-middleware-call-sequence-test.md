@@ -25,10 +25,10 @@ app.use(function *(next){
 });
 
 app.use(function *(){
-    this.body = yield getCallStacktackThunk();
+    this.body = yield getCallStackThunk();
 });
 
-function getCallStacktack(callback) {
+function getCallStack(callback) {
     setTimeout(function() {
         console.log('before processed');
         assert.deepEqual(callStack, [1,2,3])
@@ -41,9 +41,9 @@ function getCallStacktack(callback) {
 }
 
 //see http://blog.stevensanderson.com/2013/12/21/experiments-with-koa-and-javascript-generators/
-function getCallStacktackThunk() {
+function getCallStackThunk() {
     return function(callback) {
-        getCallStacktack(callback);
+        getCallStack(callback);
     };
 }
 
