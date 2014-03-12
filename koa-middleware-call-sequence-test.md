@@ -1,5 +1,6 @@
 ```js
 var koa = require('koa');
+var assert = require('assert');
 var app = koa();
 
 //see https://github.com/koajs/koa/blob/master/test/application.js#L73
@@ -24,12 +25,18 @@ app.use(function *(next){
 });
 
 app.use(function *(){
-    this.body = yield getCallStacktackThunk();//[1,2,3,4,5,6]
+    this.body = yield getCallStacktackThunk();
 });
 
 function getCallStacktack(callback) {
     setTimeout(function() {
+        console.log('before processed');
+        assert.deepEqual(callStack, [1,2,3])
+
         callback(null, callStack);
+
+        console.log('after processed');
+        assert.deepEqual(callStack, [1,2,3,4,5,6])
     }, 0);
 }
 
